@@ -45,6 +45,19 @@ export const projectsData = [
     url: "https://blog.gbrachetta.com/",
   },
   {
+    id: "blog-classic",
+    img: "blog-classic-700.webp",
+    title: "Guillermo's Blog Classic",
+    type: "LITERARY ARCHIVE // 2005–2026",
+    lead: "Twenty years of chronicles, preserved.",
+    description:
+      "A 258-entry Spanish literary archive spanning two decades of essays, "
+      + "music notes, and late-night stories. Migrated from WordPress via Python "
+      + "into a fast, static Astro & Tailwind CSS edition.",
+    tags: ["Astro", "Tailwind CSS", "Python"],
+    url: "https://www.guille.nl/",
+  },
+  {
     id: "menno-van-delft",
     img: "menno-van-delft.webp",
     title: "Menno van Delft",
