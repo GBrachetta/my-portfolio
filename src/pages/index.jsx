@@ -6,8 +6,6 @@ import portrait from "../images/me-700.webp";
 import portrait2x from "../images/me-1200.webp";
 import aboutPortrait from "../images/me-about-700.webp";
 import aboutPortrait2x from "../images/me-about-1200.webp";
-import whiteQueen from "../images/white-queen-700.webp";
-import whiteQueen2x from "../images/white-queen-1200.webp";
 import dice from "../images/mozarts-dice-game-700.webp";
 import dice2x from "../images/mozarts-dice-game-1200.webp";
 import nina from "../images/nina-przewozniak-700.webp";
@@ -166,11 +164,6 @@ const selected = [
     ...projectsData.find((project) => project.id === "parfumier"),
     image: parfumier,
     srcSet: `${parfumier} 700w, ${parfumier2x} 1200w`,
-  },
-  {
-    ...projectsData.find((project) => project.id === "white-queen"),
-    image: whiteQueen,
-    srcSet: `${whiteQueen} 700w, ${whiteQueen2x} 1200w`,
   },
   {
     ...projectsData.find((project) => project.id === "mozarts-dice-game"),

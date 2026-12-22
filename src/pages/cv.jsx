@@ -306,7 +306,7 @@ const CVPage = () => {
                 <li>
                   Engineered this portfolio (gbrachetta.com) using Gatsby 5, custom SCSS theme,
                   and synced LaTeX dossier; built Menno van Delft (bespoke audio stage &
-                  discography with Astro/Sanity) and White Queen (consultancy portal with React).
+                  discography with Astro/Sanity).
                 </li>
                 <li>
                   Built Mozart’s Musical Dice Game (new-musical-dice.vercel.app), an 18th-century
@@ -545,26 +545,6 @@ const CVPage = () => {
                 className="cv-link"
               >
                 <span>new-musical-dice.vercel.app</span>
-                {" "}
-                <Arrow />
-              </a>
-            </div>
-
-            <div className="cv-project-row">
-              <div className="cv-project-main">
-                <strong className="cv-project-name">White Queen</strong>
-                <span className="cv-project-desc">
-                  Safety consultancy corporate platform & client onboarding
-                </span>
-              </div>
-              <div className="cv-project-stack">React · SCSS · Modern UI</div>
-              <a
-                href="https://www.whitequeen.nl"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="cv-link"
-              >
-                <span>whitequeen.nl</span>
                 {" "}
                 <Arrow />
               </a>

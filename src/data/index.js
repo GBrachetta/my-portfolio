@@ -71,18 +71,6 @@ export const projectsData = [
     url: "https://www.mennovandelft.com/",
   },
   {
-    id: "white-queen",
-    img: "white-queen.webp",
-    title: "White Queen",
-    type: "SAFETY CONSULTANCY PORTAL",
-    lead: "Clarity in high-stakes safety.",
-    description:
-      "A modern digital presence for a Dutch safety consultancy. "
-      + "Crisp branding, performant architecture, and an effortless way to start the conversation.",
-    tags: ["React", "Client Branding", "Consultancy"],
-    url: "https://www.whitequeen.nl/",
-  },
-  {
     id: "mozarts-dice-game",
     img: "mozarts-dice-game.webp",
     title: "Mozart's Dice Game",
