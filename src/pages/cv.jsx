@@ -142,12 +142,6 @@ const CVPage = () => {
                 </a>
               </div>
               <div className="cv-contact-row">
-                <span className="cv-label">PHONE:</span>
-                <a href="tel:+31651063002" className="cv-link">
-                  +31 6 51063002
-                </a>
-              </div>
-              <div className="cv-contact-row">
                 <span className="cv-label">PORTFOLIO:</span>
                 <a href="https://gbrachetta.com" className="cv-link">
                   gbrachetta.com
@@ -574,7 +568,7 @@ const CVPage = () => {
         {/* Print Only Footer / Contact */}
         <footer className="cv-print-footer">
           <p>
-            Guillermo Brachetta · brachetta@me.com · +31 6 51063002 · gbrachetta.com · Melick, NL
+            Guillermo Brachetta · brachetta@me.com · gbrachetta.com · Melick, NL
           </p>
         </footer>
       </main>
