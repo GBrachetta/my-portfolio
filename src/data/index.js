@@ -141,7 +141,7 @@ export const projectsData = [
       "A fragrance discovery hub and community review archive. "
       + "Full-stack Python architecture with MongoDB search and collection curation.",
     tags: ["Flask", "MongoDB", "Full-Stack"],
-    url: "https://parfumier.herokuapp.com/",
+    url: "https://parfumier.gbrachetta.com/",
     repo: "https://github.com/GBrachetta/Parfumier",
   },
 ];
