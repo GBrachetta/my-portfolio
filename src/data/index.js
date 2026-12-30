@@ -80,7 +80,7 @@ export const projectsData = [
       "Roll the dice in the browser to compose a minuet. An interactive "
       + "Web Audio game where classical performance meets generative programming.",
     tags: ["Web Audio API", "JavaScript", "Music Game"],
-    url: "https://new-musical-dice.vercel.app/",
+    url: "https://dice.gbrachetta.com/",
     repo: "https://github.com/GBrachetta/new-musical-dice",
   },
   {

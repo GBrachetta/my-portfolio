@@ -309,7 +309,7 @@ const CVPage = () => {
                   discography with Astro/Sanity).
                 </li>
                 <li>
-                  Built Mozart’s Musical Dice Game (new-musical-dice.vercel.app), an 18th-century
+                  Built Mozart’s Musical Dice Game (dice.gbrachetta.com), an 18th-century
                   algorithmic music puzzle originally written in vanilla JavaScript and recently
                   modernized and rebuilt in React with the Web Audio API.
                 </li>
@@ -539,12 +539,12 @@ const CVPage = () => {
               </div>
               <div className="cv-project-stack">React · Web Audio API</div>
               <a
-                href="https://new-musical-dice.vercel.app"
+                href="https://dice.gbrachetta.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="cv-link"
               >
-                <span>new-musical-dice.vercel.app</span>
+                <span>dice.gbrachetta.com</span>
                 {" "}
                 <Arrow />
               </a>
