@@ -16,6 +16,7 @@ import musician from "../images/guillermo-brachetta-700.webp";
 import musician2x from "../images/guillermo-brachetta-1200.webp";
 import menno from "../images/menno-van-delft-700.webp";
 import menno2x from "../images/menno-van-delft-1200.webp";
+import temperament from "../images/temperament-lab.png";
 import blog from "../images/blog-700.webp";
 import blog2x from "../images/blog-1200.webp";
 import blogClassic from "../images/blog-classic-700.webp";
@@ -139,6 +140,11 @@ const selected = [
     ...projectsData.find((project) => project.id === "menno-van-delft"),
     image: menno,
     srcSet: `${menno} 700w, ${menno2x} 1200w`,
+  },
+  {
+    ...projectsData.find((project) => project.id === "temperament-lab"),
+    image: temperament,
+    srcSet: temperament,
   },
   {
     ...projectsData.find((project) => project.id === "my-portfolio"),

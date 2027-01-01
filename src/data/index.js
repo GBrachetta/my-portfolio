@@ -33,6 +33,18 @@ export const aboutData = {
 // PROJECTS DATA
 export const projectsData = [
   {
+    id: "temperament-lab",
+    img: "temperament-lab.png",
+    title: "Temperament Lab",
+    type: "INTERACTIVE MUSIC LAB",
+    lead: "Make history sound different.",
+    description:
+      "Explore historical keyboard tunings, hear real instruments retune in real time, "
+      + "and design your own temperament on an interactive circle of fifths.",
+    tags: ["React", "TypeScript", "Web Audio"],
+    url: "https://temperament.brachetta.com/",
+  },
+  {
     id: "blog",
     img: "blog-700.webp",
     title: "Guillermo's Blog",
